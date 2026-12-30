@@ -381,9 +381,11 @@ public final class ConfigActivity extends Activity {
             lbl.setText(THEME_LABELS[i]);
             lbl.setTextColor(p.textSecondary);
             lbl.setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f);
+            lbl.setGravity(Gravity.CENTER);
             lbl.setSingleLine(true);
+            lbl.setAutoSizeTextTypeUniformWithConfiguration(7, 11, 1, TypedValue.COMPLEX_UNIT_SP);
             LinearLayout.LayoutParams lLp = new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
             lLp.topMargin = dp(5);
             card.addView(lbl, lLp);
 

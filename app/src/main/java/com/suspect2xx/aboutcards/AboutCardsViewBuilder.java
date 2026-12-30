@@ -202,10 +202,12 @@ public final class AboutCardsViewBuilder {
         TextView devVal = new TextView(context);
         devVal.setText(specs.deviceName);
         devVal.setTextColor(p.textPrimary);
-        devVal.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16.5f);
+        devVal.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15.5f);
         devVal.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
         devVal.setMaxLines(1);
-        deviceCard.addView(devVal);
+        devVal.setAutoSizeTextTypeUniformWithConfiguration(11, 16, 1, TypedValue.COMPLEX_UNIT_SP);
+        deviceCard.addView(devVal, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         tileRow.addView(deviceCard);
 
@@ -236,10 +238,12 @@ public final class AboutCardsViewBuilder {
         TextView storageVal = new TextView(context);
         storageVal.setText(specs.storageText);
         storageVal.setTextColor(p.textPrimary);
-        storageVal.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
+        storageVal.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f);
         storageVal.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
         storageVal.setMaxLines(1);
-        storageCard.addView(storageVal);
+        storageVal.setAutoSizeTextTypeUniformWithConfiguration(10, 15, 1, TypedValue.COMPLEX_UNIT_SP);
+        storageCard.addView(storageVal, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         tileRow.addView(storageCard);
         content.addView(tileRow);

@@ -4,6 +4,14 @@ Xposed / LSPosed module that replaces the stock Android `About phone` screen (`c
 
 Created by **suspect2xx**.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/about-phone.png" width="320" alt="About phone" />
+  &nbsp;&nbsp;
+  <img src="screenshots/config-themes.png" width="320" alt="Theme settings" />
+</p>
+
 ## Features
 
 - Modern card layout: hero banner, device name tile, segmented storage bar, grouped specs card
